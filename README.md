@@ -1,0 +1,1 @@
+# Magesty.Launcher
